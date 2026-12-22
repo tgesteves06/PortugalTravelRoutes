@@ -46,7 +46,7 @@ with author and licence, and add its id to the place in `js/place-photos.js`.
 
 ## Settings before launch (`js/config.js`)
 
-- `contactEmail` – shows the "Send a suggestion" button (opens the visitor's email app) and fills the privacy policy.
+- `contactEmail` – shown in the footer ("Contact us", with a "Copy email" button) and in the privacy policy.
 - `social` – links to the social network pages; only the ones filled in appear.
 - `affiliates.booking` / `affiliates.activities` / `affiliates.carRental` – link formats from the partner programmes. While empty, the buttons stay hidden.
 

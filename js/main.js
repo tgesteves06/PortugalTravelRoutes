@@ -38,9 +38,8 @@
     $$("[data-i18n-ph]").forEach((el) => (el.placeholder = T(el.dataset.i18nPh)));
     $$(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
     $("#search-toggle").setAttribute("aria-label", T("search"));
-    const sug = $("#suggest-link");
-    if (CFG.contactEmail) { sug.hidden = false; sug.href = `mailto:${CFG.contactEmail}?subject=${encodeURIComponent(T("suggestSubject"))}`; } else sug.hidden = true;
-    $("#suggest-text").hidden = !CFG.contactEmail;
+    $("#contact-email").textContent = CFG.contactEmail || T("emailSoon2");
+    $("#copy-email").hidden = !CFG.contactEmail;
     buildIndex();
   }
 
@@ -548,16 +547,15 @@
   results.addEventListener("click", (e) => { if (e.target.closest("a")) { panelEl.hidden = true; input.value = ""; results.innerHTML = ""; } });
 
   /* ---------- Footer: share ---------- */
-  function updateShare() { $("#share-url").textContent = location.href; $("#share-msg").textContent = ""; }
-  $("#share-email-btn").addEventListener("click", () => {
-    location.href = `mailto:?subject=${encodeURIComponent(T("shareSubject"))}&body=${encodeURIComponent(`${T("shareBody")}\n\n${location.href}`)}`;
-    $("#share-msg").textContent = T("shareSent");
-  });
-  $("#share-copy").addEventListener("click", () => {
+  function updateShare() { $("#share-msg").textContent = ""; }
+  // Copy to the clipboard, or select the text so the visitor can copy it
+  function copyText(text, el, okMsg) {
     const msg = $("#share-msg");
-    const fallback = () => { const rg = document.createRange(); rg.selectNodeContents($("#share-url")); const s = getSelection(); s.removeAllRanges(); s.addRange(rg); msg.textContent = T("copyFallback"); };
-    try { navigator.clipboard.writeText(location.href).then(() => (msg.textContent = T("copied")), fallback); } catch (_) { fallback(); }
-  });
+    const fallback = () => { if (el) { const rg = document.createRange(); rg.selectNodeContents(el); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(rg); } msg.textContent = T("copyFallback"); };
+    try { navigator.clipboard.writeText(text).then(() => (msg.textContent = okMsg), fallback); } catch (_) { fallback(); }
+  }
+  $("#copy-email").addEventListener("click", () => copyText(CFG.contactEmail, $("#contact-email"), T("emailCopied")));
+  $("#share-copy").addEventListener("click", () => copyText(location.href, null, T("copied")));
   $("#year").textContent = new Date().getFullYear();
 
   /* ---------- Social networks (only the ones filled in) ---------- */

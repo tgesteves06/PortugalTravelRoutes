@@ -444,6 +444,11 @@ button { font: inherit; cursor: pointer; }
   background: rgba(255,255,255,.08); color: #fff; font: inherit; font-size: 15px;
 }
 .share-form input::placeholder { color: #a9bbdc; }
+.share-options { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+.share-options[hidden] { display: none; }
+.share-options p { flex-basis: 100%; font-size: 14px; color: #dbe5f7; margin: 0; }
+.contact-email { margin: 8px 0 12px; font-size: 18px; font-weight: 700; color: #fff; user-select: all; overflow-wrap: anywhere; }
+.site-footer p[data-i18n="contactLead"] { color: #dbe5f7; }
 .share-url { font-size: 12px; color: #a9bbdc; margin-top: 10px; word-break: break-all; }
 .share-msg { font-size: 13px; color: var(--ochre); margin-top: 6px; min-height: 1.2em; }
 .footer-bottom span { min-width: 0; }

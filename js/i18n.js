@@ -28,7 +28,7 @@ window.I18N = {
     district: "District", breadcrumb: "Routes",
     footerText: "Do you know a special place, a village or a restaurant that deserves to be on one of our routes? Send us your suggestion.",
     contact: "Contact us", follow: "Follow us", share: "Share this page", friendEmail: "Friend's email", send: "Send", copy: "Copy link",
-    shareSent: "Your email app should open with the link ready: just add your friend's address.", copied: "Link copied.", copyFallback: "Link selected. Press Ctrl+C (or ⌘C) to copy.",
+    shareSent: "Your email app should open with the link ready: just add your friend's address.", copied: "Page link copied.", copyFallback: "Selected. Press Ctrl+C (or ⌘C) to copy.",
     shareSubject: "A Portugal road trip for you", shareBody: "I found this and thought of you:",
     contactText: "Questions about a route, a partnership or a trip you are planning? Write to us and we will reply within two working days.",
     first: "First name", last: "Last name", email: "Email", country: "Country", subject: "Subject", message: "Message", select: "Select…",
@@ -88,7 +88,14 @@ window.I18N = {
     affNote: "Partner link: we may receive a commission, at no extra cost to you.",
     affMore: "Learn more",
     emailSoon: "the email on our social networks",
-    actCta: "See activities in {p}"
+    actCta: "See activities in {p}",
+    shareChoose: "Choose how to send it:",
+    shareApp: "Email app",
+    contactTitle: "Contact us",
+    contactLead: "Would you like to talk to us or send a suggestion? Write to us at:",
+    copyEmail: "Copy email",
+    emailCopied: "Email copied.",
+    emailSoon2: "(email coming soon)"
   },
   pt: {
     tagline1: "Designed by Locals.", tagline2: "Inspired by Portugal.",
@@ -118,7 +125,7 @@ window.I18N = {
     district: "Distrito", breadcrumb: "Rotas",
     footerText: "Conhece um lugar especial, uma aldeia ou um restaurante que merece estar numa das nossas rotas? Envie-nos a sua sugestão.",
     contact: "Contacte-nos", follow: "Siga-nos", share: "Partilhar esta página", friendEmail: "Email de um amigo", send: "Enviar", copy: "Copiar link",
-    shareSent: "A sua aplicação de email deve abrir com o link pronto: basta escrever o endereço do seu amigo.", copied: "Link copiado.", copyFallback: "Link selecionado. Carregue Ctrl+C (ou ⌘C) para copiar.",
+    shareSent: "A sua aplicação de email deve abrir com o link pronto: basta escrever o endereço do seu amigo.", copied: "Link da página copiado.", copyFallback: "Selecionado. Carregue Ctrl+C (ou ⌘C) para copiar.",
     shareSubject: "Uma road trip em Portugal para ti", shareBody: "Encontrei isto e lembrei-me de ti:",
     contactText: "Dúvidas sobre uma rota, uma parceria ou uma viagem que está a planear? Escreva-nos e respondemos em dois dias úteis.",
     first: "Nome", last: "Apelido", email: "Email", country: "País", subject: "Assunto", message: "Mensagem", select: "Escolha…",
@@ -178,7 +185,14 @@ window.I18N = {
     affNote: "Link de parceiro: podemos receber uma comissão, sem custo adicional para si.",
     affMore: "Saber mais",
     emailSoon: "o email indicado nas nossas redes sociais",
-    actCta: "Ver atividades em {p}"
+    actCta: "Ver atividades em {p}",
+    shareChoose: "Escolha como quer enviar:",
+    shareApp: "Aplicação de email",
+    contactTitle: "Contacte-nos",
+    contactLead: "Quer falar connosco ou enviar uma sugestão? Escreva-nos para:",
+    copyEmail: "Copiar email",
+    emailCopied: "Email copiado.",
+    emailSoon2: "(email em breve)"
   },
   es: {
     tagline1: "Designed by Locals.", tagline2: "Inspired by Portugal.",
@@ -208,7 +222,7 @@ window.I18N = {
     district: "Distrito", breadcrumb: "Rutas",
     footerText: "¿Conoces un lugar especial, un pueblo o un restaurante que merece estar en una de nuestras rutas? Envíanos tu sugerencia.",
     contact: "Contacto", follow: "Síguenos", share: "Compartir esta página", friendEmail: "Email de un amigo", send: "Enviar", copy: "Copiar enlace",
-    shareSent: "Tu aplicación de correo debería abrirse con el enlace listo: solo añade la dirección de tu amigo.", copied: "Enlace copiado.", copyFallback: "Enlace seleccionado. Pulsa Ctrl+C (o ⌘C) para copiar.",
+    shareSent: "Tu aplicación de correo debería abrirse con el enlace listo: solo añade la dirección de tu amigo.", copied: "Enlace de la página copiado.", copyFallback: "Seleccionado. Pulsa Ctrl+C (o ⌘C) para copiar.",
     shareSubject: "Un road trip por Portugal para ti", shareBody: "Encontré esto y me acordé de ti:",
     contactText: "¿Preguntas sobre una ruta, una colaboración o un viaje que estás planificando? Escríbenos y te responderemos en dos días laborables.",
     first: "Nombre", last: "Apellido", email: "Email", country: "País", subject: "Asunto", message: "Mensaje", select: "Elige…",
@@ -268,7 +282,14 @@ window.I18N = {
     affNote: "Enlace de socio: podemos recibir una comisión, sin coste adicional para ti.",
     affMore: "Saber más",
     emailSoon: "el email indicado en nuestras redes sociales",
-    actCta: "Ver actividades en {p}"
+    actCta: "Ver actividades en {p}",
+    shareChoose: "Elige cómo enviarlo:",
+    shareApp: "Aplicación de correo",
+    contactTitle: "Contacto",
+    contactLead: "¿Quieres hablar con nosotros o enviarnos una sugerencia? Escríbenos a:",
+    copyEmail: "Copiar email",
+    emailCopied: "Email copiado.",
+    emailSoon2: "(email próximamente)"
   },
   fr: {
     tagline1: "Designed by Locals.", tagline2: "Inspired by Portugal.",
@@ -298,7 +319,7 @@ window.I18N = {
     district: "District", breadcrumb: "Itinéraires",
     footerText: "Vous connaissez un lieu spécial, un village ou un restaurant qui mérite d'être sur l'un de nos itinéraires ? Envoyez-nous votre suggestion.",
     contact: "Nous contacter", follow: "Suivez-nous", share: "Partager cette page", friendEmail: "Email d'un ami", send: "Envoyer", copy: "Copier le lien",
-    shareSent: "Votre messagerie devrait s'ouvrir avec le lien prêt : ajoutez simplement l'adresse de votre ami.", copied: "Lien copié.", copyFallback: "Lien sélectionné. Appuyez sur Ctrl+C (ou ⌘C) pour copier.",
+    shareSent: "Votre messagerie devrait s'ouvrir avec le lien prêt : ajoutez simplement l'adresse de votre ami.", copied: "Lien de la page copié.", copyFallback: "Sélectionné. Appuyez sur Ctrl+C (ou ⌘C) pour copier.",
     shareSubject: "Un road trip au Portugal pour toi", shareBody: "J'ai trouvé ceci et j'ai pensé à toi :",
     contactText: "Une question sur un itinéraire, un partenariat ou un voyage en préparation ? Écrivez-nous, nous répondrons sous deux jours ouvrés.",
     first: "Prénom", last: "Nom", email: "Email", country: "Pays", subject: "Objet", message: "Message", select: "Choisir…",
@@ -358,6 +379,13 @@ window.I18N = {
     affNote: "Lien partenaire : nous pouvons recevoir une commission, sans coût supplémentaire pour vous.",
     affMore: "En savoir plus",
     emailSoon: "l'email indiqué sur nos réseaux sociaux",
-    actCta: "Voir les activités à {p}"
+    actCta: "Voir les activités à {p}",
+    shareChoose: "Choisissez comment l'envoyer :",
+    shareApp: "Application de messagerie",
+    contactTitle: "Nous contacter",
+    contactLead: "Vous voulez nous parler ou nous envoyer une suggestion ? Écrivez-nous à :",
+    copyEmail: "Copier l'email",
+    emailCopied: "Email copié.",
+    emailSoon2: "(email bientôt disponible)"
   }
 };
