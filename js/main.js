@@ -7,6 +7,13 @@
   // Fills an affiliate link format with the place searched ({q}) or a Booking.com search page ({url}).
   const affLink = (tpl, q) => (tpl || "").replace("{q}", encodeURIComponent(q))
     .replace("{url}", encodeURIComponent("https://www.booking.com/searchresults.html?ss=" + encodeURIComponent(q)));
+  // The published site has a real page per route and language (/pt/route/<id>/), made by tools/build-pages.js.
+  // Without the "ptr-pages" marker (e.g. the preview) the site uses #hash links only.
+  const PAGES = !!document.querySelector('meta[name="ptr-pages"]');
+  const PAGE_LANG = document.documentElement.dataset.pageLang || "";
+  const PAGE_VIEW = document.documentElement.dataset.pageView || "";
+  const HOME_TITLE = document.title;
+  if (PAGES) Object.values(window.PHOTOS || {}).forEach((p) => { if (p.src && !/^(\/|https?:)/.test(p.src)) p.src = "/" + p.src; });
   // The return leg (e.g. back to the airport city) becomes the last stop.
   ROUTES.forEach((r) => {
     if (r.returnTo && !r.stops.some((s) => s.isReturn)) {
@@ -25,6 +32,15 @@
   const LANGS = ["en", "pt", "es", "fr"];
   let lang = "en";
   try { const s = localStorage.getItem("ptr-lang"); if (LANGS.includes(s)) lang = s; } catch (_) {}
+  if (LANGS.includes(PAGE_LANG)) { lang = PAGE_LANG; try { localStorage.setItem("ptr-lang", lang); } catch (_) {} }
+  // Addresses of the pages, in the current language
+  const base = () => (lang === "en" ? "/" : `/${lang}/`);
+  const U = {
+    home: () => (PAGES ? base() : "#home"),
+    hash: (h) => (PAGES ? `${base()}#${h}` : `#${h}`),
+    route: (id) => (PAGES ? `${base()}route/${id}/` : `#route-${id}`)
+  };
+  const view = () => (location.hash.length > 1 ? location.hash.slice(1) : PAGE_VIEW || "home");
   const T = (k, vars) => {
     let v = (window.I18N[lang] && window.I18N[lang][k]) ?? window.I18N.en[k] ?? k;
     if (vars && typeof v === "string") for (const [a, b] of Object.entries(vars)) v = v.replace(`{${a}}`, b);
@@ -40,6 +56,8 @@
     $("#search-toggle").setAttribute("aria-label", T("search"));
     $("#contact-email").textContent = CFG.contactEmail || T("emailSoon2");
     $("#copy-email").hidden = !CFG.contactEmail;
+    $(".brand").setAttribute("href", U.home());
+    $$("[data-sec]").forEach((a) => a.setAttribute("href", U.hash(a.dataset.sec)));
     buildIndex();
   }
 
@@ -58,7 +76,7 @@
     if (!b) return;
     e.preventDefault(); e.stopPropagation();
     toggleFav(b.dataset.fav);
-    if (location.hash.startsWith("#route-")) {
+    if (view().startsWith("route-")) {
       const on = isFav(b.dataset.fav);
       b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
       b.setAttribute("aria-label", T(on ? "favRemove" : "favAdd")); b.title = T(on ? "favRemove" : "favAdd");
@@ -274,7 +292,7 @@
       ? `<span>${esc(T("oneBase"))}</span><span>${r.stops.length - 1} ${esc(T("activities"))}</span>`
       : `<span>${nightsTxt(r.nights)}</span><span>${mains(r).length} ${esc(T("stops"))}</span><span>≈ ${totalKm(r)} km</span>`;
     return `<article class="route-card">
-      <a class="route-card-link" href="#route-${r.id}">
+      <a class="route-card-link" href="${U.route(r.id)}">
         <div class="route-card-photo">${cover(r)}<span class="route-card-badge">${r.days} ${esc(T("days"))}</span></div>
         <div class="route-card-body">
           <h3>${esc(L(r.title))}</h3>
@@ -335,10 +353,10 @@
     }
     if (tab === "stay" && AFF.booking) return recList(s.stay) + `<div class="aff">
         <a class="btn btn-wine" href="${esc(affLink(AFF.booking, `${L(s.name)}, Portugal`))}" target="_blank" rel="noopener sponsored nofollow">${esc(T("bookCta", { p: L(s.name) }))}</a>
-        <p class="aff-note">${esc(T("affNote"))} <a href="#partner-links">${esc(T("affMore"))}</a></p></div>`;
+        <p class="aff-note">${esc(T("affNote"))} <a href="${U.hash("partner-links")}">${esc(T("affMore"))}</a></p></div>`;
     if (tab === "do" && AFF.activities) return recList(s.do) + `<div class="aff">
         <a class="btn btn-wine" href="${esc(affLink(AFF.activities, `${L(s.name)}, Portugal`))}" target="_blank" rel="noopener sponsored nofollow">${esc(T("actCta", { p: L(s.name) }))}</a>
-        <p class="aff-note">${esc(T("affNote"))} <a href="#partner-links">${esc(T("affMore"))}</a></p></div>`;
+        <p class="aff-note">${esc(T("affNote"))} <a href="${U.hash("partner-links")}">${esc(T("affMore"))}</a></p></div>`;
     return recList(s[tab]);
   }
 
@@ -415,7 +433,7 @@
 
     app.innerHTML = `
       <section class="route-hero"><div class="wrap">
-        <p class="crumbs"><a href="#${(SECTIONS.find((x) => x[1] === r.type) || SECTIONS[0])[0]}">${esc(T("breadcrumb"))}</a> / ${esc(L(r.title))}</p>
+        <p class="crumbs"><a href="${U.hash((SECTIONS.find((x) => x[1] === r.type) || SECTIONS[0])[0])}">${esc(T("breadcrumb"))}</a> / ${esc(L(r.title))}</p>
         <div class="route-title-row"><h1>${esc(L(r.title))}</h1>${heart(r)}</div>
         ${r.logistics ? `<p class="logistics">${ic("i-pin")}${esc(L(r.logistics))}</p>` : ""}
         <p class="lead">${esc(L(r.summary))}</p>
@@ -424,7 +442,7 @@
           ${getaway ? "" : `<a class="btn btn-primary" href="${gm.route(r)}" target="_blank" rel="noopener">${ic("i-dir")}${esc(T("fullRoute"))}</a>`}
           ${AFF.carRental ? `<a class="btn btn-wine" href="${esc(affLink(AFF.carRental, `${L(r.stops[0].name)}, Portugal`))}" target="_blank" rel="noopener sponsored nofollow">${ic("i-car")}${esc(T("carCta", { p: L(r.stops[0].name) }))}</a>` : ""}
         </div>
-        ${AFF.carRental ? `<p class="aff-note">${esc(T("affNote"))} <a href="#partner-links">${esc(T("affMore"))}</a></p>` : ""}
+        ${AFF.carRental ? `<p class="aff-note">${esc(T("affNote"))} <a href="${U.hash("partner-links")}">${esc(T("affMore"))}</a></p>` : ""}
       </div></section>
       <div class="wrap route-layout">
         <div class="map-col">
@@ -481,7 +499,7 @@
     const d = (window.LEGAL || {})[key];
     const email = CFG.contactEmail || T("emailSoon");
     app.innerHTML = `<section class="legal"><div class="wrap legal-inner">
-      <p class="crumbs"><a href="#home">${esc(T("home"))}</a></p>
+      <p class="crumbs"><a href="${U.home()}">${esc(T("home"))}</a></p>
       <h1>${esc(L(d.title))}</h1><p class="legal-updated">${esc(L(d.updated))}</p>
       ${d.sections.map((x) => `<h2>${esc(L(x.h))}</h2><p>${esc(L(x.p).replace(/\{email\}/g, email))}</p>`).join("")}
     </div></section>`;
@@ -489,15 +507,21 @@
 
   /* ---------- Router ---------- */
   function route() {
-    const h = (location.hash || "#home").slice(1);
+    const h = view();
     animId++;
     $("#main-nav").classList.remove("open");
     $("#menu-toggle").setAttribute("aria-expanded", "false");
     if (h.startsWith("route-")) {
       const r = ROUTES.find((x) => x.id === h.slice(6));
-      if (r) { viewRoute(r); setActive(r.type); window.scrollTo(0, 0); updateShare(); return; }
+      if (r) {
+        // Old shared links (/#route-<id>) open the route's own page
+        if (PAGES && !PAGE_VIEW.startsWith("route-") && location.hash) { location.replace(U.route(r.id)); return; }
+        document.title = `${L(r.title)} · Portugal Travel Routes`;
+        viewRoute(r); setActive(r.type); window.scrollTo(0, 0); updateShare(); return;
+      }
     }
     if (h === "privacy" || h === "partner-links") { viewLegal(h === "privacy" ? "privacy" : "affiliates"); setActive(null); window.scrollTo(0, 0); updateShare(); return; }
+    document.title = HOME_TITLE;
     viewHome();
     const sec = SECTIONS.find((x) => x[0] === h);
     if (sec || h === "routes") { setActive(sec ? sec[1] : null); requestAnimationFrame(() => $(`#${h}`).scrollIntoView()); }
@@ -506,7 +530,7 @@
   }
   function setActive(type) {
     const anchor = (SECTIONS.find((x) => x[1] === type) || [])[0];
-    $$(".main-nav a").forEach((a) => (a.getAttribute("href") === `#${anchor}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    $$(".main-nav a").forEach((a) => (anchor && a.dataset.sec === anchor ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
   }
   window.addEventListener("hashchange", route);
 
@@ -514,6 +538,11 @@
   $$(".lang button").forEach((b) => b.addEventListener("click", () => {
     lang = b.dataset.lang;
     try { localStorage.setItem("ptr-lang", lang); } catch (_) {}
+    if (PAGES) { // open the same page in the chosen language
+      const v = view();
+      location.href = v.startsWith("route-") ? U.route(v.slice(6)) : base() + (v === "home" ? "" : `#${v}`);
+      return;
+    }
     applyStatic();
     const y = window.scrollY; route(); window.scrollTo(0, y);
   }));
@@ -532,8 +561,8 @@
   function buildIndex() {
     index = [];
     ROUTES.forEach((r) => {
-      index.push({ title: L(r.title), kind: T("kRoute"), href: `#route-${r.id}`, text: `${L(r.title)} ${L(r.tagline)} ${L(r.summary)}` });
-      r.stops.forEach((s) => index.push({ title: L(s.name), kind: `${T("kStop")} · ${L(r.title)}`, href: `#route-${r.id}`, text: `${L(s.name)} ${s.district || ""} ${L(s.overview || s.text)} ${s.icon}` }));
+      index.push({ title: L(r.title), kind: T("kRoute"), href: U.route(r.id), text: `${L(r.title)} ${L(r.tagline)} ${L(r.summary)}` });
+      r.stops.forEach((s) => index.push({ title: L(s.name), kind: `${T("kStop")} · ${L(r.title)}`, href: U.route(r.id), text: `${L(s.name)} ${s.district || ""} ${L(s.overview || s.text)} ${s.icon}` }));
     });
   }
   input.addEventListener("input", () => {

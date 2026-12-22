@@ -2,12 +2,29 @@
 
 Authentic road trips, scenic drives and hidden gems, created by Portuguese locals.
 
-Static site (HTML, CSS, JavaScript). No build step: open `index.html` in a browser.
+Static site (HTML, CSS, JavaScript). Open `index.html` in a browser.
 Languages: English (default), Portuguese, Spanish, French.
+
+## Pages for search engines
+
+Each route has its own page in each language: `/route/<id>/` (English) and
+`/pt/route/<id>/`, `/es/route/<id>/`, `/fr/route/<id>/`, plus the home pages `/pt/`, `/es/`, `/fr/`.
+They are made from `index.html` and the data files, with their own title, description,
+language alternates, social preview and structured data. The sitemap is made at the same time.
+
+After changing `index.html`, a route, a place or a translation, run:
+
+    node tools/build-pages.js
+
+and commit the changed pages together with the change.
 
 ## Files
 
 - `js/routes.js` – all routes (one block per route)
+- `js/places-*.js` – the place cards (English and Portuguese texts)
+- `js/content-es-*.js`, `js/content-fr-*.js` – Spanish and French texts of places, routes and legal pages,
+  added by `js/content-merge.js`
+- `tools/build-pages.js` – makes the pages per route and language and `sitemap.xml`
 - `js/icons.js` – illustrated stop symbols (castle, belem, pastry, wine…)
 - `js/i18n.js` – interface texts in the four languages
 - `js/map-data.js` – district map of mainland Portugal

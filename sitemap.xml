@@ -1,4 +1,579 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://portugaltravelroutes.com/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://portugaltravelroutes.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/lisbon-to-porto/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/lisbon-to-porto/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/lisbon-to-porto/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/lisbon-to-porto/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-to-porto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-to-porto/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/wonders-of-the-interior/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/wonders-of-the-interior/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/wonders-of-the-interior/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/wonders-of-the-interior/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-interior/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-interior/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/portuguese-summer/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/portuguese-summer/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/portuguese-summer/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/portuguese-summer/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/portuguese-summer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/portuguese-summer/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/wonders-of-the-north/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/wonders-of-the-north/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/wonders-of-the-north/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/wonders-of-the-north/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-north/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-north/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/secrets-of-the-beiras/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/secrets-of-the-beiras/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/secrets-of-the-beiras/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/secrets-of-the-beiras/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-beiras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-beiras/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/wonders-of-the-centre/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/wonders-of-the-centre/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/wonders-of-the-centre/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/wonders-of-the-centre/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/wonders-of-the-centre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/wonders-of-the-centre/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/secrets-of-the-south/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/secrets-of-the-south/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/secrets-of-the-south/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/secrets-of-the-south/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/secrets-of-the-south/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/secrets-of-the-south/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/silver-coast/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/silver-coast/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/silver-coast/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/silver-coast/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/silver-coast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/silver-coast/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/arrabida-and-troia/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/arrabida-and-troia/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/arrabida-and-troia/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/arrabida-and-troia/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-and-troia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-and-troia/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/lisbon-and-cascais/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/lisbon-and-cascais/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/lisbon-and-cascais/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/lisbon-and-cascais/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/lisbon-and-cascais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/lisbon-and-cascais/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/douro-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/douro-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/douro-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/douro-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/douro-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/douro-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/cascais-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/cascais-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/cascais-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/cascais-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/cascais-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/cascais-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/sintra-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/sintra-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/sintra-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/sintra-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/sintra-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/sintra-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/arrabida-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/arrabida-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/arrabida-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/arrabida-getaway/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/arrabida-getaway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/arrabida-getaway/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/route/porto-and-braga/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/pt/route/porto-and-braga/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/es/route/porto-and-braga/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+  </url>
+  <url>
+    <loc>https://portugaltravelroutes.com/fr/route/porto-and-braga/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://portugaltravelroutes.com/pt/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://portugaltravelroutes.com/es/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://portugaltravelroutes.com/fr/route/porto-and-braga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portugaltravelroutes.com/route/porto-and-braga/"/>
+  </url>
 </urlset>
