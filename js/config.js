@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
   // Suggestion box in the footer: only the text is sent, to the contact email, through Web3Forms
   // (https://web3forms.com). Create a free access key there with the contact email and paste it here.
   // Empty = the box is hidden.
-  suggestionsKey: "",
+  suggestionsKey: "27767048-9a10-4500-a503-c5da1c491222",
 
   // Social network pages (full links). Only the ones filled in are shown.
   social: {
