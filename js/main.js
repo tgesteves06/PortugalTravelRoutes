@@ -2,6 +2,11 @@
   "use strict";
 
   const ROUTES = window.ROUTES || [];
+  const CFG = window.SITE_CONFIG || {};
+  const AFF = CFG.affiliates || {};
+  // Fills an affiliate link format with the place searched ({q}) or a Booking.com search page ({url}).
+  const affLink = (tpl, q) => (tpl || "").replace("{q}", encodeURIComponent(q))
+    .replace("{url}", encodeURIComponent("https://www.booking.com/searchresults.html?ss=" + encodeURIComponent(q)));
   // The return leg (e.g. back to the airport city) becomes the last stop.
   ROUTES.forEach((r) => {
     if (r.returnTo && !r.stops.some((s) => s.isReturn)) {
@@ -33,9 +38,9 @@
     $$("[data-i18n-ph]").forEach((el) => (el.placeholder = T(el.dataset.i18nPh)));
     $$(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
     $("#search-toggle").setAttribute("aria-label", T("search"));
-    const sel = $("#c-subject"), cur = sel.selectedIndex;
-    sel.innerHTML = `<option value="">${esc(T("select"))}</option>` + T("subjects").map((x) => `<option>${esc(x)}</option>`).join("");
-    sel.selectedIndex = Math.max(0, cur);
+    const sug = $("#suggest-link");
+    if (CFG.contactEmail) { sug.hidden = false; sug.href = `mailto:${CFG.contactEmail}?subject=${encodeURIComponent(T("suggestSubject"))}`; } else sug.hidden = true;
+    $("#suggest-text").hidden = !CFG.contactEmail;
     buildIndex();
   }
 
@@ -301,7 +306,7 @@
           <div class="route-grid">${favs.map((id) => ROUTES.find((r) => r.id === id)).filter(Boolean).map(card).join("")}</div>
         </div></section>` : ""}
       ${SECTIONS.map(([anchor, type, t, txt, icon]) => {
-        const list = ROUTES.filter((r) => r.type === type);
+        const list = ROUTES.filter((r) => r.type === type).slice().sort((a, b) => (type === "long" ? a.days - b.days : 0));
         return `<section class="section route-section" id="${anchor}"><div class="wrap">
           <div class="section-head"><h2><span class="sec-icon" aria-hidden="true">${window.iconSVG(icon, 30)}</span>${esc(T(t))}</h2><p>${esc(T(txt))}</p></div>
           <div class="route-grid">${list.map(card).join("")}
@@ -329,6 +334,9 @@
       return `<div class="photo-grid real">${list.map((ph) => `<figure><img src="${esc(ph.src)}" alt="${esc(ph.title)}" loading="lazy"><figcaption><a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.author)}</a> · ${esc(ph.license)}</figcaption></figure>`).join("")}</div>
         <div class="panel-actions"><a class="btn btn-ghost" href="${gm.photos(s)}" target="_blank" rel="noopener">${esc(T("seePhotos", { p: L(s.name) }))}</a></div>`;
     }
+    if (tab === "stay" && AFF.booking) return recList(s.stay) + `<div class="aff">
+        <a class="btn btn-wine" href="${esc(affLink(AFF.booking, `${L(s.name)}, Portugal`))}" target="_blank" rel="noopener sponsored nofollow">${esc(T("bookCta", { p: L(s.name) }))}</a>
+        <p class="aff-note">${esc(T("affNote"))} <a href="#partner-links">${esc(T("affMore"))}</a></p></div>`;
     return recList(s[tab]);
   }
 
@@ -410,7 +418,11 @@
         ${r.logistics ? `<p class="logistics">${ic("i-pin")}${esc(L(r.logistics))}</p>` : ""}
         <p class="lead">${esc(L(r.summary))}</p>
         <div class="route-stats">${stats}</div>
-        ${getaway ? "" : `<div class="route-actions"><a class="btn btn-primary" href="${gm.route(r)}" target="_blank" rel="noopener">${ic("i-dir")}${esc(T("fullRoute"))}</a></div>`}
+        <div class="route-actions">
+          ${getaway ? "" : `<a class="btn btn-primary" href="${gm.route(r)}" target="_blank" rel="noopener">${ic("i-dir")}${esc(T("fullRoute"))}</a>`}
+          ${AFF.carRental ? `<a class="btn btn-wine" href="${esc(affLink(AFF.carRental, `${L(r.stops[0].name)}, Portugal`))}" target="_blank" rel="noopener sponsored nofollow">${ic("i-car")}${esc(T("carCta", { p: L(r.stops[0].name) }))}</a>` : ""}
+        </div>
+        ${AFF.carRental ? `<p class="aff-note">${esc(T("affNote"))} <a href="#partner-links">${esc(T("affMore"))}</a></p>` : ""}
       </div></section>
       <div class="wrap route-layout">
         <div class="map-col">
@@ -434,6 +446,12 @@
       $(".tab-panel", li).innerHTML = panel(r, +li.dataset.i, tab);
     };
     const highlight = (i) => $$(".stop-pin", svg).forEach((p) => p.classList.toggle("active", +p.dataset.i === i));
+    const setOpen = (li, on) => {
+      li.classList.toggle("open", on);
+      $(".stop-head", li).setAttribute("aria-expanded", on);
+      $(".stop-body", li).hidden = !on;
+      if (on && !$(".tab-panel", li).innerHTML) setTab(li, "overview");
+    };
     const openStop = (i, scroll) => {
       const target = $(`#stop-${i}`);
       if (target.classList.contains("via")) {
@@ -441,13 +459,7 @@
         $$(".stop.via").forEach((li) => li.classList.toggle("flash", li === target));
       } else {
         const opening = !target.classList.contains("open");
-        $$(".stop.main").forEach((li) => {
-          const on = li === target && opening;
-          li.classList.toggle("open", on);
-          $(".stop-head", li).setAttribute("aria-expanded", on);
-          $(".stop-body", li).hidden = !on;
-          if (on) setTab(li, "overview");
-        });
+        setOpen(target, opening);
         highlight(opening ? i : -1);
       }
       if (scroll) target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
@@ -459,8 +471,18 @@
       p.addEventListener("click", go);
       p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
     });
-    const firstMain = r.stops.findIndex((s) => s.kind !== "via");
-    if (firstMain >= 0) openStop(firstMain, false);
+    $$(".stop.main").forEach((li) => setOpen(li, true));
+  }
+
+  /* ---------- Legal pages ---------- */
+  function viewLegal(key) {
+    const d = (window.LEGAL || {})[key];
+    const email = CFG.contactEmail || T("emailSoon");
+    app.innerHTML = `<section class="legal"><div class="wrap legal-inner">
+      <p class="crumbs"><a href="#home">${esc(T("home"))}</a></p>
+      <h1>${esc(L(d.title))}</h1><p class="legal-updated">${esc(L(d.updated))}</p>
+      ${d.sections.map((x) => `<h2>${esc(L(x.h))}</h2><p>${esc(L(x.p).replace(/\{email\}/g, email))}</p>`).join("")}
+    </div></section>`;
   }
 
   /* ---------- Router ---------- */
@@ -473,6 +495,7 @@
       const r = ROUTES.find((x) => x.id === h.slice(6));
       if (r) { viewRoute(r); setActive(r.type); window.scrollTo(0, 0); updateShare(); return; }
     }
+    if (h === "privacy" || h === "partner-links") { viewLegal(h === "privacy" ? "privacy" : "affiliates"); setActive(null); window.scrollTo(0, 0); updateShare(); return; }
     viewHome();
     const sec = SECTIONS.find((x) => x[0] === h);
     if (sec || h === "routes") { setActive(sec ? sec[1] : null); requestAnimationFrame(() => $(`#${h}`).scrollIntoView()); }
@@ -523,10 +546,8 @@
 
   /* ---------- Footer: share ---------- */
   function updateShare() { $("#share-url").textContent = location.href; $("#share-msg").textContent = ""; }
-  $("#share-form").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const to = $("#share-email").value.trim();
-    location.href = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(T("shareSubject"))}&body=${encodeURIComponent(`${T("shareBody")}\n\n${document.title}\n${location.href}`)}`;
+  $("#share-email-btn").addEventListener("click", () => {
+    location.href = `mailto:?subject=${encodeURIComponent(T("shareSubject"))}&body=${encodeURIComponent(`${T("shareBody")}\n\n${location.href}`)}`;
     $("#share-msg").textContent = T("shareSent");
   });
   $("#share-copy").addEventListener("click", () => {
@@ -536,29 +557,11 @@
   });
   $("#year").textContent = new Date().getFullYear();
 
-  /* ---------- Newsletter ---------- */
-  $("#news-form").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const f = e.currentTarget, msg = $("#news-msg");
-    msg.hidden = false;
-    if (!f.checkValidity()) { msg.textContent = T("newsError"); return; }
-    msg.textContent = T("newsOk"); f.reset();
-  });
-
-  /* ---------- Contact ---------- */
-  const modal = $("#contact-modal");
-  $("#contact-open").addEventListener("click", () => { modal.hidden = false; $("#c-subject").selectedIndex = 1; $("#c-first").focus(); });
-  const close = () => { modal.hidden = true; $("#contact-open").focus(); };
-  $("#contact-close").addEventListener("click", close);
-  modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
-  $("#contact-form").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const f = e.currentTarget, msg = $("#contact-msg");
-    msg.hidden = false;
-    if (!f.checkValidity()) { msg.textContent = T("formError"); return; }
-    msg.textContent = T("formOk"); f.reset();
-  });
+  /* ---------- Social networks (only the ones filled in) ---------- */
+  const SOCIAL = [["instagram", "Instagram", "i-ig"], ["facebook", "Facebook", "i-fb"], ["linkedin", "LinkedIn", "i-li"], ["pinterest", "Pinterest", "i-pin-int"], ["youtube", "YouTube", "i-yt"], ["tiktok", "TikTok", "i-tt"]];
+  const socialLinks = SOCIAL.filter(([k]) => (CFG.social || {})[k]);
+  $("#socials").innerHTML = socialLinks.map(([k, n, i]) => `<a href="${esc(CFG.social[k])}" target="_blank" rel="noopener" aria-label="${n}"><svg><use href="#${i}"/></svg></a>`).join("");
+  $("#follow-col").hidden = !socialLinks.length;
 
   const fs = $("#footer-school"); if (fs) fs.innerHTML = [3, 1, 0, 2, 4].map((v) => window.sardineSVG(v, 46)).join("");
   applyStatic();

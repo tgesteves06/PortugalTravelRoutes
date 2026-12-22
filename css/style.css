@@ -1,3 +1,11 @@
+/* Fonts are served from this site (no third-party requests) */
+@font-face { font-family: "DM Serif Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/dm-serif-display-400.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/manrope-400.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/manrope-500.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/manrope-600.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/manrope-700.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 800; font-display: swap; src: url("../fonts/manrope-800.woff2") format("woff2"); }
+
 /* Layout: sticky header over an azulejo band; content in a centred 1200px column;
    route view = big map (left, sticky) + itinerary (right); stacks on phones. */
 :root {
@@ -241,6 +249,22 @@ button { font: inherit; cursor: pointer; }
 .newsletter .news-check { flex-basis: 100%; color: #fbecee; font-size: 13px; }
 .news-msg { flex-basis: 100%; margin: 0; font-weight: 700; color: #fff; }
 @media (max-width: 760px) { .news-inner { grid-template-columns: 1fr; } }
+
+/* Partner links */
+.aff { margin-top: 16px; display: grid; gap: 6px; justify-items: start; }
+.aff-note { font-size: 12px; color: var(--muted); }
+.route-hero .aff-note { margin-top: 8px; }
+.aff-note a { color: var(--bordeaux); }
+
+/* Legal pages */
+.legal { padding-block: 40px 64px; }
+.legal-inner { max-width: 760px; }
+.legal h1 { font-size: clamp(32px, 4vw, 44px); }
+.legal-updated { color: var(--muted); margin: 6px 0 24px; font-size: 14px; }
+.legal h2 { font-size: 22px; margin: 24px 0 6px; }
+.legal p { max-width: 68ch; }
+.footer-links a { color: inherit; }
+.footer-links a:hover { color: #fff; }
 
 /* Why section */
 .why { background: #fff; border-block: 1px solid var(--line); }

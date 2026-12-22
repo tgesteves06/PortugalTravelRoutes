@@ -43,3 +43,12 @@ hosting is switched on and the domain's DNS points to it.
 Photos are linked to places in `js/place-photos.js` (ids from `js/photos.js`).
 To add your own photo: put the file in `images/`, add an entry to `js/photos.js`
 with author and licence, and add its id to the place in `js/place-photos.js`.
+
+## Settings before launch (`js/config.js`)
+
+- `contactEmail` – shows the "Send a suggestion" button (opens the visitor's email app) and fills the privacy policy.
+- `social` – links to the social network pages; only the ones filled in appear.
+- `affiliates.booking` / `affiliates.carRental` – link formats from the partner programmes. While empty, the buttons stay hidden.
+
+The site collects no personal data: no forms, accounts, newsletter, analytics or cookies.
+Fonts are served from `fonts/` (SIL Open Font License) and a Content Security Policy only allows the site's own files.

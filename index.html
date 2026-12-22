@@ -15,9 +15,8 @@
 <meta property="og:url" content="https://portugaltravelroutes.com/">
 <meta property="og:image" content="https://portugaltravelroutes.com/images/marvao-castle.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -70,6 +69,7 @@
   <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z" fill="currentColor"/></symbol>
   <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></symbol>
   <symbol id="i-pin-int" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M10 21l2.2-9.5M10.5 15.2c3.5 1.2 6-1 6-4.2 0-3-2.2-4.8-5-4.8-3.2 0-5 2.2-5 4.6 0 1.1.4 2 1 2.4"/></g></symbol>
+  <symbol id="i-li" viewBox="0 0 24 24"><path d="M5 9h3v10H5zM6.5 4.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h3v1.5c.5-.9 1.7-1.8 3.4-1.8 3.2 0 3.6 2.1 3.6 4.7V19h-3v-5c0-1.3 0-2.9-1.8-2.9S13 12.5 13 13.9V19h-3z" fill="currentColor"/></symbol>
   <symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 2.8 2.4 4.6 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -117,22 +117,6 @@
 
 <main id="app"></main>
 
-<section class="newsletter" aria-labelledby="news-title">
-  <div class="wrap news-inner">
-    <div>
-      <h2 id="news-title" data-i18n="newsTitle">New routes in your inbox</h2>
-      <p data-i18n="newsText">Receive new routes and travel tips by email. No spam, and you can unsubscribe at any time.</p>
-    </div>
-    <form id="news-form" class="news-form" novalidate>
-      <label for="news-email" class="visually-hidden" data-i18n="email">Email</label>
-      <input id="news-email" type="email" required data-i18n-ph="newsPh" placeholder="Your email">
-      <button class="btn btn-wine" type="submit" data-i18n="newsBtn">Subscribe</button>
-      <label class="check news-check"><input type="checkbox" id="news-consent" required> <span data-i18n="newsConsent">I want to receive the newsletter and accept the privacy policy.</span></label>
-      <p class="news-msg" id="news-msg" hidden role="status"></p>
-    </form>
-  </div>
-</section>
-
 <!-- ===== Footer (all pages) ===== -->
 <footer class="site-footer">
   <div class="tile-band"></div>
@@ -142,73 +126,31 @@
         <svg class="brand-logo" aria-hidden="true"><use href="#logo"/></svg>
         <span class="brand-name">Portugal Travel Routes</span>
       </div>
-      <p data-i18n="footerText">Road trips planned by people who live here.</p>
-      <p style="margin-top:16px"><button class="btn btn-ochre" id="contact-open" data-i18n="suggestBtn">Send a suggestion</button></p>
+      <p id="suggest-text" data-i18n="footerText">Road trips planned by people who live here.</p>
+      <p style="margin-top:16px"><a class="btn btn-ochre" id="suggest-link" href="#" hidden data-i18n="suggestBtn">Send a suggestion</a></p>
     </div>
-    <div>
+    <div id="follow-col">
       <h2 data-i18n="follow">Follow us</h2>
-      <div class="socials">
-        <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
-        <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
-        <a href="#" aria-label="Pinterest"><svg><use href="#i-pin-int"/></svg></a>
-        <a href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
-        <a href="#" aria-label="TikTok"><svg><use href="#i-tt"/></svg></a>
-      </div>
+      <div class="socials" id="socials"></div>
     </div>
     <div>
       <h2 data-i18n="share">Share this page</h2>
-      <form class="share-form" id="share-form">
-        <label for="share-email" class="visually-hidden">Friend's email</label>
-        <input id="share-email" type="email" placeholder="Friend's email" data-i18n-ph="friendEmail" required>
-        <button class="btn btn-light" type="submit" data-i18n="send">Send</button>
+      <div class="share-form">
+        <button class="btn btn-light" type="button" id="share-email-btn" data-i18n="shareEmailBtn">Share by email</button>
         <button class="btn btn-ghost" type="button" id="share-copy" data-i18n="copy">Copy link</button>
-      </form>
+      </div>
       <p class="share-url" id="share-url"></p>
       <p class="share-msg" id="share-msg" role="status"></p>
     </div>
   </div>
   <div class="wrap footer-bottom">
     <span class="footer-left"><span class="footer-school" id="footer-school" aria-hidden="true"></span>© <span id="year"></span> Portugal Travel Routes</span>
-    <span><span data-i18n="mapCredit"></span> · <span data-i18n="madeIn">Made in Portugal</span></span>
+    <span class="footer-links"><a href="#privacy" data-i18n="privacy">Privacy</a> · <a href="#partner-links" data-i18n="partnerLinks">Partner links</a> · <span data-i18n="mapCredit"></span> · <span data-i18n="madeIn">Made in Portugal</span></span>
   </div>
 </footer>
 
-<!-- ===== Contact modal ===== -->
-<div class="modal" id="contact-modal" hidden role="dialog" aria-modal="true" aria-labelledby="contact-title">
-  <div class="modal-card">
-    <div class="tile-band"></div>
-    <button class="icon-btn modal-close" id="contact-close" aria-label="Close"><svg><use href="#i-close"/></svg></button>
-    <div class="modal-body">
-      <h2 id="contact-title" data-i18n="contact">Contact us</h2>
-      <p data-i18n="contactText"></p>
-      <form id="contact-form" novalidate>
-        <div class="form-grid">
-          <div class="field"><label for="c-first"><span data-i18n="first"></span> *</label><input id="c-first" required></div>
-          <div class="field"><label for="c-last"><span data-i18n="last"></span> *</label><input id="c-last" required></div>
-          <div class="field"><label for="c-email"><span data-i18n="email"></span> *</label><input id="c-email" type="email" required></div>
-          <div class="field">
-            <label for="c-country"><span data-i18n="country"></span> *</label>
-            <select id="c-country" required>
-              <option value="" data-i18n="select">Select…</option>
-              <option>Portugal</option><option>United Kingdom</option><option>United States</option>
-              <option>Canada</option><option>Brazil</option><option>France</option><option>Germany</option>
-              <option>Spain</option><option>Netherlands</option><option>Other</option>
-            </select>
-          </div>
-          <div class="field full">
-            <label for="c-subject"><span data-i18n="subject"></span> *</label>
-            <select id="c-subject" required></select>
-          </div>
-          <div class="field full"><label for="c-msg"><span data-i18n="message"></span> *</label><textarea id="c-msg" required></textarea></div>
-          <label class="check full field"><input type="checkbox" id="c-consent" required> <span data-i18n="consent"></span></label>
-        </div>
-        <p style="margin-top:18px"><button class="btn btn-primary" type="submit" data-i18n="sendMsg">Send message</button></p>
-        <p class="form-msg" id="contact-msg" hidden role="status"></p>
-      </form>
-    </div>
-  </div>
-</div>
-
+<script src="js/config.js"></script>
+<script src="js/legal.js"></script>
 <script src="js/map-data.js"></script>
 <script src="js/icons.js"></script>
 <script src="js/i18n.js"></script>

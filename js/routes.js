@@ -83,7 +83,7 @@
 
     {
       id: "portuguese-summer",
-      type: "long", days: 12, nights: 11, photo: "milfontes-river",
+      type: "long", days: 12, nights: 11, photo: "benagil-1",
       title: x("Portuguese Summer", "Verão Português", "Verano Portugués", "Été portugais"),
       tagline: x("From Lisbon to the Algarve along wild beaches and white villages", "De Lisboa ao Algarve por praias selvagens e aldeias brancas"),
       logistics: x("Arrival in Lisbon and departure from Faro", "Chegada a Lisboa e partida de Faro"),
@@ -431,7 +431,7 @@
 
     {
       id: "porto-and-braga",
-      type: "getaway", days: 5, nights: 4, photo: "porto-1",
+      type: "medium", days: 5, nights: 4, photo: "porto-1",
       title: x("Porto and Braga", "Porto e Braga", "Oporto y Braga", "Porto et Braga"),
       tagline: x("Two days in Porto and two in Braga, the heart of the Minho", "Dois dias no Porto e dois em Braga, no coração do Minho"),
       logistics: x("Start and end in Porto", "Início e fim no Porto"),
