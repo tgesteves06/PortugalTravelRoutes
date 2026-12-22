@@ -24,6 +24,7 @@ window.SITE_CONFIG = {
   // While empty, the buttons are hidden.
   affiliates: {
     booking: "",
+    activities: "",   // e.g. GetYourGuide: "https://www.getyourguide.com/s/?q={q}&partner_id=XXXXXXX"
     carRental: ""
   }
 };

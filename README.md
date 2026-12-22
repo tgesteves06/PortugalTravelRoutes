@@ -48,7 +48,7 @@ with author and licence, and add its id to the place in `js/place-photos.js`.
 
 - `contactEmail` – shows the "Send a suggestion" button (opens the visitor's email app) and fills the privacy policy.
 - `social` – links to the social network pages; only the ones filled in appear.
-- `affiliates.booking` / `affiliates.carRental` – link formats from the partner programmes. While empty, the buttons stay hidden.
+- `affiliates.booking` / `affiliates.activities` / `affiliates.carRental` – link formats from the partner programmes. While empty, the buttons stay hidden.
 
 The site collects no personal data: no forms, accounts, newsletter, analytics or cookies.
 Fonts are served from `fonts/` (SIL Open Font License) and a Content Security Policy only allows the site's own files.

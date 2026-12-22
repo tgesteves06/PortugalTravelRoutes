@@ -337,6 +337,9 @@
     if (tab === "stay" && AFF.booking) return recList(s.stay) + `<div class="aff">
         <a class="btn btn-wine" href="${esc(affLink(AFF.booking, `${L(s.name)}, Portugal`))}" target="_blank" rel="noopener sponsored nofollow">${esc(T("bookCta", { p: L(s.name) }))}</a>
         <p class="aff-note">${esc(T("affNote"))} <a href="#partner-links">${esc(T("affMore"))}</a></p></div>`;
+    if (tab === "do" && AFF.activities) return recList(s.do) + `<div class="aff">
+        <a class="btn btn-wine" href="${esc(affLink(AFF.activities, `${L(s.name)}, Portugal`))}" target="_blank" rel="noopener sponsored nofollow">${esc(T("actCta", { p: L(s.name) }))}</a>
+        <p class="aff-note">${esc(T("affNote"))} <a href="#partner-links">${esc(T("affMore"))}</a></p></div>`;
     return recList(s[tab]);
   }
 

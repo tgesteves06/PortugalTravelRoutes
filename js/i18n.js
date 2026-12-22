@@ -87,7 +87,8 @@ window.I18N = {
     carCta: "Rent a car in {p}",
     affNote: "Partner link: we may receive a commission, at no extra cost to you.",
     affMore: "Learn more",
-    emailSoon: "the email on our social networks"
+    emailSoon: "the email on our social networks",
+    actCta: "See activities in {p}"
   },
   pt: {
     tagline1: "Designed by Locals.", tagline2: "Inspired by Portugal.",
@@ -176,7 +177,8 @@ window.I18N = {
     carCta: "Alugar carro em {p}",
     affNote: "Link de parceiro: podemos receber uma comissão, sem custo adicional para si.",
     affMore: "Saber mais",
-    emailSoon: "o email indicado nas nossas redes sociais"
+    emailSoon: "o email indicado nas nossas redes sociais",
+    actCta: "Ver atividades em {p}"
   },
   es: {
     tagline1: "Designed by Locals.", tagline2: "Inspired by Portugal.",
@@ -265,7 +267,8 @@ window.I18N = {
     carCta: "Alquilar coche en {p}",
     affNote: "Enlace de socio: podemos recibir una comisión, sin coste adicional para ti.",
     affMore: "Saber más",
-    emailSoon: "el email indicado en nuestras redes sociales"
+    emailSoon: "el email indicado en nuestras redes sociales",
+    actCta: "Ver actividades en {p}"
   },
   fr: {
     tagline1: "Designed by Locals.", tagline2: "Inspired by Portugal.",
@@ -354,6 +357,7 @@ window.I18N = {
     carCta: "Louer une voiture à {p}",
     affNote: "Lien partenaire : nous pouvons recevoir une commission, sans coût supplémentaire pour vous.",
     affMore: "En savoir plus",
-    emailSoon: "l'email indiqué sur nos réseaux sociaux"
+    emailSoon: "l'email indiqué sur nos réseaux sociaux",
+    actCta: "Voir les activités à {p}"
   }
 };
