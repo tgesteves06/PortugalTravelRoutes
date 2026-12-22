@@ -55,7 +55,9 @@
     $$(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
     $("#search-toggle").setAttribute("aria-label", T("search"));
     $("#contact-email").textContent = CFG.contactEmail || T("emailSoon2");
-    $("#copy-email").hidden = !CFG.contactEmail;
+    const cb = $("#copy-email");
+    cb.hidden = !CFG.contactEmail;
+    cb.setAttribute("aria-label", T("copyEmail")); cb.title = T("copyEmail");
     $(".brand").setAttribute("href", U.home());
     $$("[data-sec]").forEach((a) => a.setAttribute("href", U.hash(a.dataset.sec)));
     buildIndex();
@@ -578,10 +580,10 @@
   /* ---------- Footer: share ---------- */
   function updateShare() { $("#share-msg").textContent = ""; }
   // Copy to the clipboard, or select the text so the visitor can copy it
-  function copyText(text, el, okMsg) {
+  function copyText(text, el, okMsg, onOk) {
     const msg = $("#share-msg");
     const fallback = () => { if (el) { const rg = document.createRange(); rg.selectNodeContents(el); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(rg); } msg.textContent = T("copyFallback"); };
-    try { navigator.clipboard.writeText(text).then(() => (msg.textContent = okMsg), fallback); } catch (_) { fallback(); }
+    try { navigator.clipboard.writeText(text).then(() => { msg.textContent = okMsg; if (onOk) onOk(); }, fallback); } catch (_) { fallback(); }
   }
   /* ---------- Footer: suggestion box (only the text is sent, through Web3Forms) ---------- */
   const sForm = $("#suggest-form");
@@ -614,8 +616,13 @@
       finally { btn.disabled = false; }
     });
   }
-  $("#copy-email").addEventListener("click", () => copyText(CFG.contactEmail, $("#contact-email"), T("emailCopied")));
-  $("#share-copy").addEventListener("click", () => copyText(location.href, null, T("copied")));
+  $("#copy-email").addEventListener("click", (e) => {
+    const btn = e.currentTarget;
+    copyText(CFG.contactEmail, $("#contact-email"), T("emailCopied"), () => {
+      btn.classList.add("done");
+      setTimeout(() => { btn.classList.remove("done"); $("#share-msg").textContent = ""; }, 2500);
+    });
+  });
   $("#year").textContent = new Date().getFullYear();
 
   /* ---------- Social networks (only the ones filled in) ---------- */

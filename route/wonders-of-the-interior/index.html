@@ -308,6 +308,8 @@
     <use href="#rose-pt-n"/>
     <circle cx="32" cy="32" r="2.6" fill="#1b4a9c" stroke="#fbfcfe" stroke-width="1.2"/>
   </symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></g></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
@@ -420,11 +422,8 @@
     <div>
       <h2 data-i18n="contactTitle">Contact us</h2>
       <p data-i18n="contactLead">Would you like to talk to us or send a suggestion? Write to us at:</p>
-      <p class="contact-email" id="contact-email"></p>
-      <div class="share-form">
-        <button class="btn btn-light btn-sm" type="button" id="copy-email" data-i18n="copyEmail">Copy email</button>
-        <button class="btn btn-ghost btn-sm" type="button" id="share-copy" data-i18n="copy">Copy link</button>
-      </div>
+      <p class="contact-email"><span id="contact-email"></span>
+        <button class="copy-btn" type="button" id="copy-email"><svg class="ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></p>
       <p class="share-msg" id="share-msg" role="status"></p>
     </div>
   </div>
