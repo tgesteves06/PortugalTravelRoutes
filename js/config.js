@@ -4,12 +4,12 @@
 window.SITE_CONFIG = {
   // Email shown for suggestions and in the privacy policy (e.g. "info@portugaltravelroutes.com").
   // While empty, the "Send a suggestion" button is hidden.
-  contactEmail: "",
+  contactEmail: "portugaltravelroutes@gmail.com",
 
   // Social network pages (full links). Only the ones filled in are shown.
   social: {
-    instagram: "",
-    facebook: "",
+    instagram: "https://www.instagram.com/portugaltravelroutes/",
+    facebook: "https://www.facebook.com/people/Portugal-Travel-Routes/61596763993825/",
     linkedin: "",
     pinterest: "",
     youtube: "",
