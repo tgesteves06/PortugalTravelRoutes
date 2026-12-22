@@ -191,11 +191,12 @@
   C["legal.privacy.updated"] = "Dernière mise à jour : décembre 2026";
   S("privacy", [
     ["Qui sommes-nous", "Portugal Travel Routes (portugaltravelroutes.com) est un site de suggestions de voyage au Portugal. Contact : {email}."],
-    ["Données collectées", "Aucune. Ce site n'a ni formulaire, ni compte utilisateur, ni newsletter, ni statistiques de visite, et il n'utilise pas de cookies."],
+    ["Données collectées", "Nous ne collectons pas de données personnelles. Ce site n'a ni compte utilisateur, ni newsletter, ni statistiques de visite, et il n'utilise pas de cookies. La boîte à suggestions n'envoie que le texte que vous écrivez (voir ci-dessous)."],
     ["Ce qui est conservé sur votre appareil", "La langue choisie et vos itinéraires favoris sont conservés uniquement dans votre navigateur (stockage local). Nous ne les recevons jamais. Vous pouvez les supprimer en effaçant les données de ce site dans votre navigateur."],
     ["Hébergement", "Le site est hébergé sur GitHub Pages (GitHub, Inc.). Pour des raisons de sécurité, le serveur peut enregistrer des données techniques, comme votre adresse IP. Consultez la déclaration de confidentialité de GitHub pour en savoir plus."],
     ["Liens externes et partenaires", "Le site contient des liens vers d'autres sites, comme Google Maps, Wikimedia Commons et des partenaires de réservation. Lorsque vous les ouvrez, leurs propres politiques de confidentialité et de cookies s'appliquent. Les liens partenaires peuvent utiliser des cookies du partenaire pour enregistrer une réservation."],
     ["Si vous nous écrivez", "Nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre, et nous les supprimons lorsqu'ils ne sont plus nécessaires."],
+    ["Boîte à suggestions", "La boîte à suggestions envoie le texte que vous écrivez et l'adresse de la page où vous êtes à notre adresse e-mail, via le service Web3Forms. Elle ne demande ni votre nom ni votre e-mail. Comme tout site web, le service reçoit votre adresse IP pour transmettre le message et bloquer le spam. N'écrivez pas de données personnelles dans la suggestion. Nous utilisons les suggestions uniquement pour améliorer les itinéraires et supprimons les e-mails lorsqu'ils ne sont plus nécessaires."],
     ["Vos droits", "Vous pouvez demander l'accès à vos données, leur rectification ou leur suppression en écrivant à {email}. Vous pouvez aussi saisir l'autorité portugaise de protection des données (CNPD, www.cnpd.pt)."]
   ]);
   C["legal.affiliates.updated"] = "Dernière mise à jour : décembre 2026";

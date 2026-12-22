@@ -191,11 +191,12 @@
   C["legal.privacy.updated"] = "Última actualización: diciembre de 2026";
   S("privacy", [
     ["Quiénes somos", "Portugal Travel Routes (portugaltravelroutes.com) es un sitio web de sugerencias de viaje por Portugal. Contacto: {email}."],
-    ["Datos que recogemos", "Ninguno. Este sitio no tiene formularios, cuentas de usuario, boletín ni estadísticas de visitas, y no usa cookies."],
+    ["Datos que recogemos", "No recogemos datos personales. Este sitio no tiene cuentas de usuario, boletín ni estadísticas de visitas, y no usa cookies. El buzón de sugerencias solo envía el texto que escribas (ver más abajo)."],
     ["Qué se guarda en tu dispositivo", "El idioma que eliges y tus rutas favoritas se guardan solo en tu navegador (almacenamiento local). Nunca los recibimos. Puedes borrarlos eliminando los datos de este sitio en tu navegador."],
     ["Alojamiento del sitio", "El sitio está alojado en GitHub Pages (GitHub, Inc.). Por motivos de seguridad, el servidor puede registrar datos técnicos, como la dirección IP. Consulta la declaración de privacidad de GitHub para más información."],
     ["Enlaces externos y socios", "El sitio tiene enlaces a otros sitios, como Google Maps, Wikimedia Commons y socios de reservas. Al abrirlos, se aplican sus propias políticas de privacidad y de cookies. Los enlaces de socios pueden usar cookies del socio para registrar una reserva."],
     ["Si nos escribes un email", "Usamos tu dirección de email y el mensaje solo para responder, y los borramos cuando ya no son necesarios."],
+    ["Buzón de sugerencias", "El buzón de sugerencias envía el texto que escribes y la dirección de la página en la que estás a nuestro email, a través del servicio Web3Forms. No pide tu nombre ni tu email. Como cualquier sitio web, el servicio recibe tu dirección IP para entregar el mensaje y bloquear el spam. No escribas datos personales en la sugerencia. Usamos las sugerencias solo para mejorar las rutas y borramos los emails cuando ya no son necesarios."],
     ["Tus derechos", "Puedes pedir el acceso, la corrección o la eliminación de tus datos escribiendo a {email}. También puedes reclamar ante la autoridad portuguesa de protección de datos (CNPD, www.cnpd.pt)."]
   ]);
   C["legal.affiliates.updated"] = "Última actualización: diciembre de 2026";

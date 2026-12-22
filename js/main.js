@@ -583,6 +583,37 @@
     const fallback = () => { if (el) { const rg = document.createRange(); rg.selectNodeContents(el); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(rg); } msg.textContent = T("copyFallback"); };
     try { navigator.clipboard.writeText(text).then(() => (msg.textContent = okMsg), fallback); } catch (_) { fallback(); }
   }
+  /* ---------- Footer: suggestion box (only the text is sent, through Web3Forms) ---------- */
+  const sForm = $("#suggest-form");
+  if (CFG.suggestionsKey) {
+    sForm.hidden = false;
+    sForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const box = $("#suggest-msg"), st = $("#suggest-status"), btn = $("button", sForm);
+      const msg = box.value.trim();
+      if (msg.length < 3) { st.textContent = T("sugEmpty"); box.focus(); return; }
+      if ($("#suggest-bot").checked) { box.value = ""; st.textContent = T("sugThanks"); return; } // robots
+      btn.disabled = true; st.textContent = T("sugSending");
+      try {
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: CFG.suggestionsKey,
+            subject: "Nova sugestão – Portugal Travel Routes",
+            from_name: "Portugal Travel Routes (caixa de sugestões)",
+            message: msg,
+            page: location.href,
+            language: lang
+          })
+        });
+        const j = await res.json().catch(() => ({}));
+        if (!res.ok || !j.success) throw new Error("not sent");
+        box.value = ""; st.textContent = T("sugThanks");
+      } catch (_) { st.textContent = T("sugError"); }
+      finally { btn.disabled = false; }
+    });
+  }
   $("#copy-email").addEventListener("click", () => copyText(CFG.contactEmail, $("#contact-email"), T("emailCopied")));
   $("#share-copy").addEventListener("click", () => copyText(location.href, null, T("copied")));
   $("#year").textContent = new Date().getFullYear();

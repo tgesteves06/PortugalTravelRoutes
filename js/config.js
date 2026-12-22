@@ -6,6 +6,11 @@ window.SITE_CONFIG = {
   // While empty, the "Send a suggestion" button is hidden.
   contactEmail: "portugaltravelroutes@gmail.com",
 
+  // Suggestion box in the footer: only the text is sent, to the contact email, through Web3Forms
+  // (https://web3forms.com). Create a free access key there with the contact email and paste it here.
+  // Empty = the box is hidden.
+  suggestionsKey: "",
+
   // Social network pages (full links). Only the ones filled in are shown.
   social: {
     instagram: "https://www.instagram.com/portugaltravelroutes/",

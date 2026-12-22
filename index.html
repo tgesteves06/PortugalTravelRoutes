@@ -58,7 +58,7 @@
 <meta name="ptr-pages" content="1">
 <meta name="theme-color" content="#1b4a9c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -191,6 +191,15 @@
         <span class="brand-name">Portugal Travel Routes</span>
       </div>
       <p id="suggest-text" data-i18n="footerText">Road trips planned by people who live here.</p>
+      <form class="suggest-form" id="suggest-form" hidden novalidate>
+        <textarea id="suggest-msg" rows="3" maxlength="2000" required aria-labelledby="suggest-text" data-i18n-ph="sugPlaceholder"></textarea>
+        <input type="checkbox" class="hp" id="suggest-bot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="suggest-row">
+          <button class="btn btn-light btn-sm" type="submit" data-i18n="sugSend">Send suggestion</button>
+          <small data-i18n="sugNote">We read every suggestion but we don't reply here. Please don't include personal data.</small>
+        </div>
+        <p class="share-msg" id="suggest-status" role="status"></p>
+      </form>
     </div>
     <div id="follow-col">
       <h2 data-i18n="follow">Follow us</h2>
